@@ -1,9 +1,5 @@
 # CLE - Assignment 01
 
-**Name:** Sanskruti Dnyaneshwar Shinde  
-**College:** Sanjivani College of Engineering, Kopargaon  
-**Mentor:** Aditya Chandel  
-
 ## Contents
 
 | File | Description |
